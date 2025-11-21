@@ -118,7 +118,7 @@ const ManagePlans = () => {
     <>
       <td className="px-4 py-3">#{plan.id}</td>
       <td className="px-4 py-3 font-semibold">{plan.name}</td>
-      <td className="px-4 py-3">${plan.price}</td>
+      <td className="px-4 py-3">₹{plan.price}</td>
       <td className="px-4 py-3">{plan.data}</td>
       <td className="px-4 py-3">{plan.calls}</td>
       <td className="px-4 py-3">{plan.sms}</td>
@@ -202,7 +202,7 @@ const ManagePlans = () => {
 
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-1">
-                  Price ($)
+                  Price (₹)
                 </label>
                 <input
                   type="number"

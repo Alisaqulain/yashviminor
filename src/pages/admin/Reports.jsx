@@ -135,7 +135,7 @@ const Reports = () => {
                       dataKey="revenue"
                       stroke="#ec4899"
                       strokeWidth={2}
-                      name="Revenue ($)"
+                      name="Revenue (₹)"
                     />
                   </LineChart>
                 </ResponsiveContainer>

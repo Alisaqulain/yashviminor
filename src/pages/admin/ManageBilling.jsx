@@ -59,7 +59,7 @@ const ManageBilling = () => {
         {users[bill.userId]?.name || `User #${bill.userId}`}
       </td>
       <td className="px-4 py-3">{bill.planName}</td>
-      <td className="px-4 py-3 font-semibold">${bill.amount}</td>
+      <td className="px-4 py-3 font-semibold">₹{bill.amount}</td>
       <td className="px-4 py-3">
         {new Date(bill.dueDate).toLocaleDateString()}
       </td>

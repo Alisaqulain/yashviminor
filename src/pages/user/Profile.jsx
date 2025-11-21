@@ -101,7 +101,7 @@ const Profile = () => {
       <Navbar />
       <div className="flex">
         <Sidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
-        <div className="flex-1 lg:ml-64">
+        <div className="flex-1">
           <div className="p-4 sm:p-6 lg:p-8">
             <button
               onClick={() => setSidebarOpen(true)}

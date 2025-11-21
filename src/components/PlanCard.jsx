@@ -15,7 +15,7 @@ const PlanCard = ({ plan, onSubscribe }) => {
       <div className="text-center">
         <h3 className="text-2xl font-bold text-gray-800 mb-2">{plan.name}</h3>
         <div className="mb-4">
-          <span className="text-4xl font-bold text-primary-600">${plan.price}</span>
+          <span className="text-4xl font-bold text-primary-600">₹{plan.price}</span>
           <span className="text-gray-600">/month</span>
         </div>
       </div>

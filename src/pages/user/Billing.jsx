@@ -37,7 +37,7 @@ const Billing = () => {
     <>
       <td className="px-4 py-3">#{bill.id}</td>
       <td className="px-4 py-3">{bill.planName}</td>
-      <td className="px-4 py-3 font-semibold">${bill.amount}</td>
+      <td className="px-4 py-3 font-semibold">₹{bill.amount}</td>
       <td className="px-4 py-3">
         {new Date(bill.dueDate).toLocaleDateString()}
       </td>
@@ -70,7 +70,7 @@ const Billing = () => {
       <Navbar />
       <div className="flex">
         <Sidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
-        <div className="flex-1 lg:ml-64">
+        <div className="flex-1">
           <div className="p-4 sm:p-6 lg:p-8">
             <button
               onClick={() => setSidebarOpen(true)}

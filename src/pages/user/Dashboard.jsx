@@ -57,7 +57,7 @@ const UserDashboard = () => {
       <Navbar />
       <div className="flex">
         <Sidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
-        <div className="flex-1 lg:ml-64">
+        <div className="flex-1">
           <div className="p-4 sm:p-6 lg:p-8">
             <div className="mb-6">
               <button
@@ -76,7 +76,7 @@ const UserDashboard = () => {
                 title="Current Plan"
                 value={currentPlan?.name || 'No Plan'}
                 icon="📦"
-                subtitle={currentPlan ? `$${currentPlan.price}/month` : 'Subscribe to a plan'}
+                subtitle={currentPlan ? `₹${currentPlan.price}/month` : 'Subscribe to a plan'}
                 color="primary"
               />
               <DashboardCard
@@ -106,7 +106,7 @@ const UserDashboard = () => {
                     </div>
                     <div className="flex justify-between">
                       <span className="text-gray-600">Price:</span>
-                      <span className="font-semibold">${currentPlan.price}/month</span>
+                      <span className="font-semibold">₹{currentPlan.price}/month</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-gray-600">Data:</span>
@@ -154,7 +154,7 @@ const UserDashboard = () => {
                           </p>
                         </div>
                         <div className="text-right">
-                          <p className="font-semibold">${bill.amount}</p>
+                          <p className="font-semibold">₹{bill.amount}</p>
                           <span
                             className={`text-xs px-2 py-1 rounded ${
                               bill.status === 'paid'

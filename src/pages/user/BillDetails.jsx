@@ -133,7 +133,7 @@ const BillDetails = () => {
                     <p className="text-gray-600">Monthly Subscription</p>
                   </div>
                   <div className="text-right">
-                    <p className="text-3xl font-bold text-primary-600">${bill.amount}</p>
+                    <p className="text-3xl font-bold text-primary-600">₹{bill.amount}</p>
                     <span
                       className={`inline-block mt-2 px-3 py-1 rounded-full text-xs font-semibold ${
                         bill.status === 'paid'
